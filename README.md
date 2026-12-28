@@ -30,6 +30,7 @@ security, and code that stays maintainable after the first thousand commits.
 | :--- | :--- | :--- |
 | **[Herdr Fleet ↗](https://github.com/NotDvsh/herdr-fleet)** | Live graph and sidebar for every coding agent you're running, with a file explorer and editor (open source) | JavaScript · Python · Herdr |
 | **[Focal ↗](projects/focal/README.md)** | Cross-platform focus & study app with real-time multiplayer study rooms | Flutter · Firebase · Swift |
+| **[SwipeUI ↗](https://swipeui.app)** | Animated UI components and app kits for React Native and Expo, copied into your app as source | React Native · Expo · TypeScript |
 | **[Marks ↗](#-marks)** | Marks tracker that works out weighted totals and what each grade still needs, with home screen widgets | Flutter · Firebase · SwiftUI |
 | **[Journal.IO ↗](projects/journal-io/README.md)** | Privacy-conscious journaling app with AI-assisted pattern insights | React Native · Node · MongoDB · OpenAI |
 | **[NSS IIIT Delhi ↗](projects/nss-iiitd/README.md)** | Official site for IIIT Delhi's NSS unit — static, dependency-free, with a build that fails on insecure markup | Vite · Vanilla JS · CSS · sharp |
@@ -87,7 +88,26 @@ synchronized study room.
 
 Focal’s website recorded **2,230 visits** and **3,070 pageviews** over 30 days (October 8–November 7, 2026). [See the traffic report and Cloudflare screenshots →](projects/focal/traction.md)
 
-<div align="left"><b><a href="projects/focal/README.md">Read the full Focal case study →</a></b></div>
+<div align="left"><b><a href="projects/focal/README.md">Read the full Focal case study →</a></b> · <b><a href="https://focalapp.org">focalapp.org ↗</a></b></div>
+
+---
+
+<br/>
+
+## 👆 SwipeUI
+
+> **The polish your app is missing.** Premium UI components for React Native and Expo, with native motion, copied into your app as source you own.
+
+**Highlights**
+
+- 182 components and 9 app kits, animated on the UI thread
+- Five themes and 13 chart components
+- Added to a project with the SwipeUI CLI or an MCP server
+- A free iPhone app that runs the components natively, with real springs and haptics
+
+<sub>React Native · Expo · TypeScript</sub>
+
+<div align="left"><b><a href="https://swipeui.app">swipeui.app ↗</a></b></div>
 
 ---
 
