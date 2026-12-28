@@ -31,6 +31,7 @@ security, and code that stays maintainable after the first thousand commits.
 | :--- | :--- | :--- |
 | **[Herdr Fleet ↗](https://github.com/NotDvsh/herdr-fleet)** | Live graph and sidebar for every coding agent you're running, with a file explorer and editor (open source) | JavaScript · Python · Herdr |
 | **[Focal ↗](projects/focal/README.md)** | Cross-platform focus & study app with real-time multiplayer study rooms | Flutter · Firebase · Swift |
+| **[Marks ↗](#-marks)** | Marks tracker that works out weighted totals and what each grade still needs, with home screen widgets | Flutter · Firebase · SwiftUI |
 | **[Journal.IO ↗](projects/journal-io/README.md)** | Privacy-conscious journaling app with AI-assisted pattern insights | React Native · Node · MongoDB · OpenAI |
 | **[NSS IIIT Delhi ↗](projects/nss-iiitd/README.md)** | Official site for IIIT Delhi's NSS unit — static, dependency-free, with a build that fails on insecure markup | Vite · Vanilla JS · CSS · sharp |
 | **[Canvas Studio ↗](projects/canvas-studio/README.md)** | Local-first design tool in the browser — infinite canvas, undoable commands, vector PDF export, and a validated AI layout assistant | React · TypeScript · Konva · Zustand · IndexedDB |
@@ -88,6 +89,25 @@ synchronized study room.
 Focal’s website recorded **2,230 visits** and **3,070 pageviews** over 30 days (October 8–November 7, 2026). [See the traffic report and Cloudflare screenshots →](projects/focal/traction.md)
 
 <div align="left"><b><a href="projects/focal/README.md">Read the full Focal case study →</a></b></div>
+
+---
+
+<br/>
+
+## 📊 Marks
+
+> **Know where you stand.** A marks tracker that turns raw scores into a weighted total and shows what you still need for each grade.
+
+**Highlights**
+
+- Courses split into weighted parts, with best-of-N, bonus marks and per-score weights
+- What-if sliders that show the final grade, and the percentage each grade still needs
+- Home screen and lock screen widgets on iPhone, plus a Mac widget, written in SwiftUI
+- Topic goals with spaced revision, streaks and a daily target
+- Answer sheets turned from photos into a cropped, ordered PDF
+- Automatic daily backups on the phone, and account sync through Firebase
+
+<sub>Flutter · Dart · Firebase · SwiftUI/WidgetKit · private repository</sub>
 
 ---
 
