@@ -29,6 +29,7 @@ security, and code that stays maintainable after the first thousand commits.
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
+| **[Herdr Fleet ↗](https://github.com/NotDvsh/herdr-fleet)** | Live graph and sidebar for every coding agent you're running, with a file explorer and editor (open source) | JavaScript · Python · Herdr |
 | **[Focal ↗](projects/focal/README.md)** | Cross-platform focus & study app with real-time multiplayer study rooms | Flutter · Firebase · Swift |
 | **[Journal.IO ↗](projects/journal-io/README.md)** | Privacy-conscious journaling app with AI-assisted pattern insights | React Native · Node · MongoDB · OpenAI |
 | **[NSS IIIT Delhi ↗](projects/nss-iiitd/README.md)** | Official site for IIIT Delhi's NSS unit — static, dependency-free, with a build that fails on insecure markup | Vite · Vanilla JS · CSS · sharp |
@@ -36,6 +37,29 @@ security, and code that stays maintainable after the first thousand commits.
 | **[Metro Simulator ↗](projects/metro-simulator/README.md)** | Multi-line transit simulator with journey planning, scheduling, and fares | Python |
 | **[Assembler & Simulator ↗](projects/simulator-assembler/README.md)** | RISC-V toolchain — assembles source to machine code and executes it | Python · RISC-V |
 | **[Gym Management System ↗](projects/gym-management-system/README.md)** | Multi-role, database-backed management system for members, staff, and classes | Python · MySQL |
+
+---
+
+<br/>
+
+## 🛰️ Herdr Fleet
+
+> **See every agent at once.** A layout for the Herdr desktop app that shows which coding agents are working, which are stuck, and how they are connected.
+
+<a href="https://github.com/NotDvsh/herdr-fleet"><img src="https://raw.githubusercontent.com/NotDvsh/herdr-fleet/main/docs/banner.png" alt="Herdr Fleet: a graph of running coding agents beside a sidebar with each agent's status"></a>
+
+**Highlights**
+
+- Agent graph with a map view and a force-directed network view
+- Leaders, teams and links, so agents know who to send work to
+- A live sidebar that shows each agent's latest step or the question it is waiting on
+- File explorer and editor with Git colours, drafts and Markdown preview
+- Optional limits on how many helpers an agent may start
+- Install and uninstall scripts that never overwrite existing files
+
+<sub>JavaScript · Python standard library · Herdr mods · Apache-2.0</sub>
+
+<div align="left"><b><a href="https://github.com/NotDvsh/herdr-fleet">See the code and install it →</a></b></div>
 
 ---
 
